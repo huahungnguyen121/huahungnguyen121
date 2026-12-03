@@ -110,6 +110,10 @@ I graduated from the **[University of Science – Vietnam National University, H
 - **LinkedIn:** [huahung-nguyen](https://www.linkedin.com/in/huahung-nguyen/)
 - **Email:** [huahung.nguyen01@gmail.com](mailto:huahung.nguyen01@gmail.com)
 
+## 📊 GitHub Stats
+
+![Profile Views](https://komarev.com/ghpvc/?username=huahungnguyen121&label=Profile%20Views&style=for-the-badge&color=0e75b6)
+
 <!---
 huahungnguyen121/huahungnguyen121 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
