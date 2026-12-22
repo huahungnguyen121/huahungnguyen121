@@ -75,7 +75,7 @@ A language-learning platform featuring real-world stories adapted to different p
 
 A browser-based reader focused on providing a clean and customizable reading experience.
 
-### 🎙️ [Seiyuupedia](https://seiyuupedia.netlify.app/)
+### 🎙️ [Seiyuupedia](https://seiyuupedia.vercel.app/)
 
 A web app for exploring Japanese voice actors (seiyuu) and their works.
 
